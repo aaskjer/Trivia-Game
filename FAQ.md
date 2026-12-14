@@ -8,13 +8,13 @@
 
 Everything sits under your Streamer.bot base directory:
 ```
-Chat Games/Trivia Game/configs.json             ← settings and all chat messages
-Chat Games/Trivia Game/Trivia-Questions.json    ← the questions you write yourself
-Chat Games/Trivia Game/Sources/                 ← what Wikidata, OdeNet, PokeAPI and IGDB sent
-Chat Games/Trivia Game/Overlay/                 ← the OBS overlay page, written by the game
-Chat Games/Trivia Game/uiframework.layout.json  ← the window's theme, language and your layout of it
-UIFramework/lib/                                ← UIFramework.dll, which the settings action fetches and keeps current
-Chat Games/Logs/Trivia-log-YYYY-MM-DD.txt       ← action log, a fresh file per day
+Chat Games/Trivia Game/configs.json                        ← settings and all chat messages
+Chat Games/Trivia Game/Trivia-Questions.json               ← the questions you write yourself
+Chat Games/Trivia Game/Sources/                            ← what Wikidata, OdeNet, PokeAPI and IGDB sent
+Chat Games/Trivia Game/Overlay/                            ← the OBS overlay page, written by the game
+Chat Games/Trivia Game/UIFramework/uiframework.layout.json ← the window's theme, language and your layout of it
+UIFramework/lib/                                           ← UIFramework.dll, which the settings action fetches and keeps current
+Chat Games/Logs/Trivia-log-YYYY-MM-DD.txt                  ← action log, a fresh file per day
 ```
 Settings and messages share `configs.json`. An older `messages.json` moves into `configs.json` on the first run of the game or of the settings window and stays as `messages.json.migrated`. Log files are kept indefinitely — nothing is deleted automatically.
 
